@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+cybershield.db
+.fernet.key
+.env
+.venv/
+instance/
+tests/__pycache__/
+*.sqlite3
